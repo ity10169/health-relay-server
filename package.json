@@ -1,0 +1,12 @@
+{
+  "name": "health-assistant-relay",
+  "version": "1.0.0",
+  "description": "Relay server cifrato per Health Pet Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
